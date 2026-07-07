@@ -4,7 +4,6 @@ const info = {
     name: "معاذ مدحت",
     from: "القاهرة",
     email: "moaazmedhat265@gmail.com",
-    phone:01200595087
 }
 
 ```
